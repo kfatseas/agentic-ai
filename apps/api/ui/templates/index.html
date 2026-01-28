@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>local-agentic-services</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        header {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1 {
+            margin: 0;
+            color: #333;
+        }
+        nav {
+            margin-top: 15px;
+        }
+        nav a {
+            margin-right: 15px;
+            text-decoration: none;
+            color: #0066cc;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .status {
+            display: inline-block;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        .status.healthy {
+            background: #d4edda;
+            color: #155724;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🤖 local-agentic-services</h1>
+        <p>A local-first agent platform for small businesses</p>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/docs">API Docs</a>
+            <a href="/api/health">Health Check</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Welcome!</h2>
+        <p>Your local agentic AI platform is running. Here's what you can do:</p>
+        
+        <h3>📚 Document Management</h3>
+        <ul>
+            <li>Drop files into <code>data/watch_folder/</code> for automatic processing</li>
+            <li>Search documents with citations at <code>/api/docs/search</code></li>
+            <li>View document library at <code>/api/docs</code></li>
+        </ul>
+
+        <h3>📧 Email Intelligence</h3>
+        <ul>
+            <li>Connect Gmail via OAuth (see <code>scripts/gmail_oauth_setup.md</code>)</li>
+            <li>View inbox at <code>/api/inbox</code></li>
+            <li>Run email concierge agent to triage and draft replies</li>
+        </ul>
+
+        <h3>✅ Approval Workflow</h3>
+        <ul>
+            <li>Review pending approvals at <code>/api/approvals</code></li>
+            <li>All agent actions require human approval</li>
+            <li>Full audit trail in <code>/api/traces</code></li>
+        </ul>
+
+        <h3>🔧 Quick Links</h3>
+        <ul>
+            <li><a href="/docs">Interactive API Documentation</a></li>
+            <li><a href="/api/settings">View Settings</a></li>
+            <li><a href="/api/traces">Agent Run Traces</a></li>
+        </ul>
+
+        <h3>📖 Documentation</h3>
+        <ul>
+            <li><code>README.md</code> - Full documentation</li>
+            <li><code>QUICKSTART.md</code> - Getting started guide</li>
+            <li><code>PROJECT_SUMMARY.md</code> - Architecture overview</li>
+            <li><code>CONTRIBUTING.md</code> - Contribution guidelines</li>
+        </ul>
+
+        <p style="margin-top: 30px;">
+            <strong>Status:</strong> <span class="status healthy">Healthy</span>
+        </p>
+    </div>
+</body>
+</html>
